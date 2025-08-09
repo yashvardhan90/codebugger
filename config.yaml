@@ -1,0 +1,44 @@
+# CodeBugger Configuration
+
+# Model Configuration - Choose from: claude, openai, google
+model_provider: "claude"
+
+# Model settings
+models:
+  claude:
+    model_name: "claude-3-5-sonnet-20241022"
+    api_key_env: "ANTHROPIC_API_KEY"
+    max_tokens: 4000
+    temperature: 0.3
+  
+  openai:
+    model_name: "gpt-4o"
+    api_key_env: "OPENAI_API_KEY"
+    max_tokens: 4000
+    temperature: 0.3
+  
+  google:
+    model_name: "gemini-2.0-flash-exp"
+    api_key_env: "GOOGLE_API_KEY"
+    max_tokens: 4000
+    temperature: 0.3
+
+# Agent settings
+agents:
+  tournament_rounds: 3
+  max_hypotheses: 5
+  debate_turns: 5
+  confidence_threshold: 0.7
+
+# Data collection settings
+data_collection:
+  max_files_to_analyze: 20
+  include_external_sources: true
+  stackoverflow_search: true
+  github_search: true
+
+# Output settings
+output:
+  save_intermediate_results: true
+  results_dir: "./results"
+  detailed_logging: true
